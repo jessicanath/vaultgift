@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+.ts-node-out/
+
+# Rust / Soroban
+contracts/target/
+contracts/**/*.wasm
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+coverage/
+.nyc_output/

@@ -1,0 +1,13 @@
+# CODEOWNERS — reviewers are auto-requested for matching paths
+
+# Default: all files
+* @lumigift/maintainers
+
+# Smart contract — requires extra scrutiny
+/contracts/ @lumigift/contract-reviewers
+
+# Security-sensitive paths
+/src/lib/auth.ts @lumigift/maintainers
+/src/lib/paystack.ts @lumigift/maintainers
+/src/server/middleware/ @lumigift/maintainers
+/migrations/ @lumigift/maintainers
